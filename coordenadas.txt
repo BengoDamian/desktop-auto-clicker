@@ -1,0 +1,2 @@
+Primera coordenada: X=773, Y=989
+Segunda coordenada: X=835, Y=556
